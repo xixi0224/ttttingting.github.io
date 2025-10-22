@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>寻宝历险记3.0</title>
+    <!-- 外部资源引入 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 引入Tailwind基础样式和脚本 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        treasure: {
+                            gold: '#d4af37',
+                            brown: '#8b5a2b',
+                            dark: '#8b4513',
+                            light: '#f5f1e6',
+                            success: '#2e7d32',
+                            danger: '#d32f2f'
+                        }
+                    },
+                    fontFamily: {
+                        adventure: ['"Trebuchet MS"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-treasure-light min-h-screen">
+    <div id="app"></div>
+    <!-- 引入Vite入口文件 -->
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
